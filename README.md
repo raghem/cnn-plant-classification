@@ -86,4 +86,4 @@ cnn-plant-classification/
 ## 👤 Author
 **Raghe Mahamud**  
 - GitHub: https://github.com/raghem  
-- LinkedIn: https://www.linkedin.com/in/raghe-mahamud-88985a323/
+- LinkedIn: https://www.linkedin.com/in/raghemahamud/
